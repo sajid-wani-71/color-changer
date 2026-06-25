@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.bt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+#btn,
+#bttn,
+.red-btn {
+  background-color: aqua;
+  color: rgb(122, 96, 96);
+  cursor: pointer;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .bt {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #btn,
+  #bttn,
+  .red-btn {
+    width: 80%;
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  #btn,
+  #bttn,
+  .red-btn {
+    width: 180px;
+    font-size: 17px;
+  }
+}
+
+/* Laptops */
+@media (min-width: 769px) and (max-width: 1024px) {
+  #btn,
+  #bttn,
+  .red-btn {
+    width: 200px;
+    font-size: 18px;
+  }
+}
+
+/* Desktop and Large Screens */
+@media (min-width: 1025px) {
+  #btn,
+  #bttn,
+  .red-btn {
+    width: 220px;
+    font-size: 20px;
+  }
+}
